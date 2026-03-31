@@ -1,0 +1,54 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# PyInstaller / Python packaging
+build/
+dist/
+dist_unified/
+build_unified/
+*.spec.bak
+
+# Embedded / Keil / ARM
+*.o
+*.d
+*.crf
+*.dep
+*.map
+*.htm
+*.hex
+*.lnp
+*.lib
+*.axf
+*.elf
+*.iex
+*.lst
+*.scvd.bak
+JLinkLog.txt
+JLinkLog.txt.*
+JLinkSettings.ini
+
+# Common generated folders
+Debug/
+Release/
+Listings/
+Objects/
+
+# Local tools / caches
+.vs/
+.idea/
+
